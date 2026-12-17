@@ -8,7 +8,7 @@
 - Recurring hosting cost: ₹0 currently. Cloudflare Free has usage/platform limits; it is not literally unlimited.
 
 ## Contents
-Responsive Aristox gaming portal with About, Privacy and Terms pages, SEO metadata, truthful structured data, sitemap and robots file. Includes the original, playable arcade game **Neon District: Night Run** at `/play.html`, with keyboard and touch controls. The referenced GTA V game is not integrated. One approved Adsterra Native Banner script is included. Google ownership verification file and metadata are present.
+Responsive Aristox gaming portal with About, Privacy and Terms pages, SEO metadata, truthful structured data, sitemap and robots file. Includes the original, playable arcade game **Neon District: Night Run** at `/play.html`, with keyboard and touch controls. The referenced GTA V game is not integrated. One approved Adsterra Native Banner unit is installed in separate, labeled placements on the homepage and game page. Google ownership verification file and metadata are present.
 
 ## Live checks completed
 - HTTPS homepage loads and renders expected Aristox portal content.
@@ -20,9 +20,9 @@ Responsive Aristox gaming portal with About, Privacy and Terms pages, SEO metada
 - Actual mobile device testing, broad browser compatibility, WebGPU/cross-origin-isolation, analytics, full broken-link crawl, and full console diagnostics have not been verified. Touch controls are implemented but are not a substitute for device testing.
 
 ## Game and monetization status
-The GTA V browser build is not integrated. The referenced public repository describes a reverse-engineered port with approximately 21.2 GB of game data; no rightsholder authorization to redistribute it has been verified. Cloudflare Pages' free plan caps each file at 25 MiB and the number of site files at 20,000, making it unsuitable for the full asset bundle as presented. The site accurately states this and instead offers the independent arcade game; do not advertise GTA V itself as playable here.
+The GTA V browser build is not integrated. The referenced public repository describes a reverse-engineered port with approximately 21.2 GB of game data; no rightsholder authorization to redistribute it has been verified. Cloudflare Pages Free allows at most 20,000 files per site and 25 MiB per file. The repository's chunking may address individual file size, but the final deployed file count and a remote build have not been verified. Even if the assets fit the free technical limits, the site will not distribute them without documented rights. It currently offers the independent arcade game; do not advertise GTA V itself as playable here.
 
-Adsterra website approved; one Native Banner ad unit is active and its generated code is installed in a labeled, non-game placement. No popunder or adult ads enabled. Publisher dashboard showed $0.00 at setup; no earnings are established or guaranteed. Analytics is not connected. Google Search Console ownership is verified and the homepage is indexed; the sitemap fetch remains unresolved. Bing Webmaster Tools is not connected. No custom domain purchased. A public source repository has been created at https://github.com/AristoGladson/aristox-gta-5; the site source files are published there.
+Adsterra website approved; one Native Banner ad unit is active in labeled placements on the homepage and game page, separate from gameplay and controls. No popunder or adult format was enabled in the dashboard. Publisher dashboard showed $0.00 at setup; no earnings are established or guaranteed. Analytics is not connected. Google Search Console ownership is verified and the homepage is indexed; the sitemap fetch remains unresolved. Bing Webmaster Tools is not connected. No custom domain purchased. A public source repository has been created at https://github.com/AristoGladson/aristox-gta-5; the site source files are published there.
 
 ## Remaining steps
 1. Obtain documented authorization for the GTA V game build/data before any integration, or add separately licensed games.
