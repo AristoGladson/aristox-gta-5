@@ -14,6 +14,6 @@ This is a static website. Open `index.html` to view the portal. `play.html`, `ga
 
 ## Hosting and monetization
 
-The live site is hosted on Cloudflare Pages Free. The homepage includes an approved Adsterra Native Banner placement, separate from game controls. Advertising revenue depends on actual visitors, geography, ad demand, and other factors; it is not guaranteed.
+The live site is hosted on Cloudflare Pages Free. Labeled Adsterra Native Banner placements appear on the homepage and game page, separate from game controls. Advertising revenue depends on actual visitors, geography, ad demand, and other factors; it is not guaranteed.
 
 See [DEPLOYMENT-REPORT.md](DEPLOYMENT-REPORT.md) for verified deployment, SEO, and integration status.
